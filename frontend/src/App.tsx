@@ -78,7 +78,6 @@ export default function App() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [toasts, setToasts] = useState<Toast[]>([]);
 
-  const textAreaRef = useRef<HTMLTextAreaElement | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const toastIdRef = useRef(0);
@@ -294,10 +293,6 @@ export default function App() {
     }, 180);
     return () => window.clearTimeout(timeout);
   }, [historyQuery]);
-
-  useEffect(() => {
-    resizeTextArea();
-  }, [text]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -678,15 +673,6 @@ export default function App() {
     }, kind === "error" ? 6500 : 3800);
   }
 
-  function resizeTextArea() {
-    const textarea = textAreaRef.current;
-    if (!textarea) {
-      return;
-    }
-    textarea.style.height = "auto";
-    textarea.style.height = `${Math.min(Math.max(textarea.scrollHeight, 360), 1400)}px`;
-  }
-
   function copyShareUrl() {
     if (!currentGeneration) {
       pushToast("info", "Generate audio before copying a local URL.");
@@ -891,7 +877,6 @@ export default function App() {
               </div>
 
               <textarea
-                ref={textAreaRef}
                 className="text-area mt-4"
                 value={text}
                 spellCheck={false}
