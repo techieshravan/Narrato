@@ -1,0 +1,73 @@
+{
+  "": {
+    "dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/NarratoMac.d",
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/NarratoMac.o",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/master.swiftdeps"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/AppPaths.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AppPaths.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AppPaths~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AppPaths.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AppPaths.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/AudioExporter.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AudioExporter.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AudioExporter~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AudioExporter.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/AudioExporter.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/ContentView.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/ContentView.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/ContentView.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/DocumentExtractor.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/DocumentExtractor.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/DocumentExtractor~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/DocumentExtractor.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/DocumentExtractor.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/KaraokeTextEditor.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KaraokeTextEditor.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KaraokeTextEditor~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KaraokeTextEditor.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KaraokeTextEditor.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/KokoroManager.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroManager.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroManager.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroManager.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/KokoroPlaybackEngine.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroPlaybackEngine.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroPlaybackEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroPlaybackEngine.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/KokoroPlaybackEngine.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/LibraryStore.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/LibraryStore.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/LibraryStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/LibraryStore.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/LibraryStore.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/Models.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/Models.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/Models.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/Models.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/NarratoMacApp.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/NarratoMacApp.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/NarratoMacApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/NarratoMacApp.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/NarratoMacApp.dia"
+  },
+  "/Users/shravank/Documents/Narrato/NarratoMac/Sources/NarratoMac/SpeechEngine.swift": {
+    "object": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/SpeechEngine.swift.o",
+    "swiftmodule": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/SpeechEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/SpeechEngine.swiftdeps",
+    "diagnostics": "/Users/shravank/Documents/Narrato/NarratoMac/.build/arm64-apple-macosx/release/NarratoMac.build/SpeechEngine.dia"
+  }
+}
